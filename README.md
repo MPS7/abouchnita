@@ -1,11 +1,11 @@
-# Anass Bouchnita — PI academic website (v11, October 2026)
+# Anass Bouchnita — PI academic website (December 2026)
 
 This is a static, multipage academic website. It retains the original navy/ivory academic style and includes the site owner's existing portrait and scholarly figures.
 
 ## Deploy on GitHub Pages
 
 1. Create a GitHub repository (or use the existing academic website repository).
-2. Upload **all files inside `bouchnita-academic-site/`** to the repository root. In particular, `index.html`, `site.js`, `styles.css`, and `assets/` must be at the same level.
+2. Upload **all files inside the extracted archive** to the repository root. In particular, `index.html`, `site.js`, `styles.css`, and `assets/` must be at the same level.
 3. In GitHub select **Settings → Pages → Build and deployment → Deploy from a branch**, then select `main` and `/ (root)`.
 4. The site will be at `https://<username>.github.io/<repository>/`, unless configured as a user site or custom domain.
 
@@ -13,13 +13,13 @@ No build step, dependencies, API keys, or server-side runtime are needed.
 
 ## Pages
 
-- `index.html`: PI overview, affiliation, latest Frontiers Research Topic, earlier news.
+- `index.html`: Faculty overview, affiliation, and selected recent news.
 - `research.html`: integrated multiscale modeling and mechanistically informed AI research program, with a nonredundant set of methods and domain applications.
 - `cancer-cell-dynamics.html`: a two-column synthesis of the ERK/p38 tumor–immune study and the 2019 EGFR model, with figures, findings and citations; related works follow.
 - `cardiovascular.html`: consolidated studies on platelet calcium signaling and coagulation thresholds, with paired scientific panels and citations.
 - `infection-immunity.html`: a consolidated ISG/viral regulation study with paired scientific plots, plus published influenza and population-immunity results, epiENGAGE, and citations.
 - `mechanistic-ai.html`: a consolidated EGFR/ERK surrogate-learning study illustrated by author working-result plots, followed by related AI applications.
-- `publications.html`: searchable/filterable collection of **55 peer-reviewed journal articles and 7 conference proceedings** derived from the supplied CV, with DOI links or Google Scholar title searches.
+- `publications.html`: searchable/filterable collection of **57 published journal articles, 2 accepted articles, and 7 conference proceedings** derived from the supplied CV, with DOI links or Google Scholar title searches.
 - `people.html`, `software.html`, `about.html`: existing team and software sections; expanded academic biography and responsibilities.
 
 ## Editing and updating
