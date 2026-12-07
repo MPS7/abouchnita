@@ -1,8 +1,52 @@
 {
-  "source": "My_cv (5).pdf — journal articles and peer-reviewed proceedings",
-  "journalArticles": 55,
+  "source": "My_cv (7).pdf — December 2026 update",
+  "journalArticles": 57,
   "proceedings": 7,
   "records": [
+    {
+      "id": "A2",
+      "year": 2026,
+      "title": "Adaptive multi-model ensembles for improved epidemic projections and decision support",
+      "authors": "Fiandrino, S., Paolotti, D., Bay, C., Chinazzi, M., Davis, J. T., Bents, S. J., Perofsky, A. C., Turtle, J., Riley, P., Ben-Nun, M., Moore, S. M., Perkins, A., Espana, G., Srivastava, A., Al Aawar, M., Bandekar, S. R., Bi, K., Bouchnita, A., et al.",
+      "journal": "Nature Communications",
+      "citation": "Accepted",
+      "area": "infection",
+      "url": "",
+      "kind": "accepted"
+    },
+    {
+      "id": "A1",
+      "year": 2026,
+      "title": "A computational digital twin framework integrating clot formation under flow with in vitro thrombin generation for virtual assessment of NOAC therapy",
+      "authors": "Ul Hosna, A., Volpert, V., Bouchnita, A.",
+      "journal": "Computer Methods and Programs in Biomedicine",
+      "citation": "Accepted",
+      "area": "cardio",
+      "url": "",
+      "kind": "accepted"
+    },
+    {
+      "id": "J57",
+      "year": 2026,
+      "title": "Reconstructing epidemic dynamics from incomplete public health surveillance data using observation-constrained learning",
+      "authors": "Bouchnita, A.",
+      "journal": "Digital Health",
+      "citation": "12, 20552076261511492",
+      "area": "methods",
+      "url": "https://doi.org/10.1177/20552076261511492",
+      "kind": "journal"
+    },
+    {
+      "id": "J56",
+      "year": 2026,
+      "title": "Multi-model insights into racial and ethnic heterogeneities in early COVID-19 transmission and severity in the U.S.",
+      "authors": "Bents, S. J., Larsen, S. L., Jung, S.-M., Howerton, E., Contamin, L., Loo, S. L., Gozzi, N., Davis, J. T., Vespignani, A., Chinazzi, M., Perra, N., Bandekar, S. R., Bi, K., Bouchnita, A., et al.",
+      "journal": "American Journal of Epidemiology",
+      "citation": "Advance online publication, kwag289",
+      "area": "infection",
+      "url": "https://doi.org/10.1093/aje/kwag289",
+      "kind": "journal"
+    },
     {
       "id": "J55",
       "year": 2026,
@@ -685,5 +729,6 @@
       "kind": "proceedings",
       "url": ""
     }
-  ]
+  ],
+  "acceptedArticles": 2
 }

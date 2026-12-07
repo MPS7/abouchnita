@@ -1,6 +1,49 @@
-// Peer-reviewed bibliography transcribed from Anass Bouchnita's CV (October 2026).
-// J1–J55: journal articles; P1–P7: peer-reviewed conference proceedings.
+// Bibliography from the supplied December 2026 CV. J = published, A = accepted, P = proceedings.
 const publications = [
+ {
+  "id": "A2",
+  "year": 2026,
+  "title": "Adaptive multi-model ensembles for improved epidemic projections and decision support",
+  "authors": "Fiandrino, S., Paolotti, D., Bay, C., Chinazzi, M., Davis, J. T., Bents, S. J., Perofsky, A. C., Turtle, J., Riley, P., Ben-Nun, M., Moore, S. M., Perkins, A., Espana, G., Srivastava, A., Al Aawar, M., Bandekar, S. R., Bi, K., Bouchnita, A., et al.",
+  "journal": "Nature Communications",
+  "citation": "Accepted",
+  "area": "infection",
+  "url": "",
+  "kind": "accepted"
+ },
+ {
+  "id": "A1",
+  "year": 2026,
+  "title": "A computational digital twin framework integrating clot formation under flow with in vitro thrombin generation for virtual assessment of NOAC therapy",
+  "authors": "Ul Hosna, A., Volpert, V., Bouchnita, A.",
+  "journal": "Computer Methods and Programs in Biomedicine",
+  "citation": "Accepted",
+  "area": "cardio",
+  "url": "",
+  "kind": "accepted"
+ },
+ {
+  "id": "J57",
+  "year": 2026,
+  "title": "Reconstructing epidemic dynamics from incomplete public health surveillance data using observation-constrained learning",
+  "authors": "Bouchnita, A.",
+  "journal": "Digital Health",
+  "citation": "12, 20552076261511492",
+  "area": "methods",
+  "url": "https://doi.org/10.1177/20552076261511492",
+  "kind": "journal"
+ },
+ {
+  "id": "J56",
+  "year": 2026,
+  "title": "Multi-model insights into racial and ethnic heterogeneities in early COVID-19 transmission and severity in the U.S.",
+  "authors": "Bents, S. J., Larsen, S. L., Jung, S.-M., Howerton, E., Contamin, L., Loo, S. L., Gozzi, N., Davis, J. T., Vespignani, A., Chinazzi, M., Perra, N., Bandekar, S. R., Bi, K., Bouchnita, A., et al.",
+  "journal": "American Journal of Epidemiology",
+  "citation": "Advance online publication, kwag289",
+  "area": "infection",
+  "url": "https://doi.org/10.1093/aje/kwag289",
+  "kind": "journal"
+ },
  {
   "id": "J55",
   "year": 2026,
@@ -691,15 +734,15 @@ function renderPublications(){
  const target=document.getElementById('pubList'); if(!target)return;
  const query=(document.getElementById('pubSearch')?.value||'').toLocaleLowerCase().trim();
  const area=document.getElementById('pubFilter')?.value||'all';
- const kind=document.getElementById('pubKind')?.value||'journal';
+ const kind=document.getElementById('pubKind')?.value||'all';
  const records=publications.filter(p=>(kind==='all'||p.kind===kind)&&(area==='all'||p.area===area)&&
- [p.year,p.title,p.authors,p.journal,p.citation,p.id].join(' ').toLocaleLowerCase().includes(query)).sort((a,b)=>b.year-a.year || (a.kind===b.kind ? Number(b.id.slice(1))-Number(a.id.slice(1)) : a.kind==='journal' ? -1 : 1));
+ [p.year,p.title,p.authors,p.journal,p.citation,p.id].join(' ').toLocaleLowerCase().includes(query)).sort((a,b)=>b.year-a.year || (({accepted:0,journal:1,proceedings:2}[a.kind])-({accepted:0,journal:1,proceedings:2}[b.kind])) || Number(b.id.slice(1))-Number(a.id.slice(1)));
  const groups=new Map();
  for(const record of records){const y=String(record.year);if(!groups.has(y))groups.set(y,[]);groups.get(y).push(record);}
  target.innerHTML=Array.from(groups).map(([year,items])=>`<section class="pub-year-group" aria-label="Publications from ${year}"><h2 class="pub-year-heading">${year} <span>${items.length} ${items.length===1?'record':'records'}</span></h2>${items.map(p=>{
- const url=p.url||scholarUrl(p.title); const linkLabel=p.url?'Read publication':'Find publication';
- return `<article class="pub-item"><div class="pub-entry-number">${safe(p.id)}</div><div class="pub-body"><h3><a class="pub-title-link" href="${safe(url)}" target="_blank" rel="noopener noreferrer">${safe(p.title)} <span aria-hidden="true">↗</span></a></h3><p class="pub-authors">${safe(p.authors)}</p><p class="pub-citation"><em>${safe(p.journal)}</em>${p.citation?', '+safe(p.citation):''}.</p><div class="pub-meta"><span>${safe(areaLabels[p.area])}</span>${p.kind==='proceedings'?'<span>Conference proceeding</span>':''}<a href="${safe(url)}" target="_blank" rel="noopener noreferrer">${linkLabel} ↗</a></div></div></article>`;}).join('')}</section>`).join('') || '<p class="no-results">No matching publications. Try another term or filter.</p>';
- const label=(kind==='journal'?'journal articles':kind==='proceedings'?'conference proceedings':'journal articles and proceedings');
+ const url=p.kind==='accepted'?'':p.url||scholarUrl(p.title); const linkLabel=p.url?'Read publication':'Find publication'; const title=url?`<a class="pub-title-link" href="${safe(url)}" target="_blank" rel="noopener noreferrer">${safe(p.title)} <span aria-hidden="true">↗</span></a>`:safe(p.title);
+ return `<article class="pub-item"><div class="pub-entry-number">${safe(p.id)}</div><div class="pub-body"><h3>${title}</h3><p class="pub-authors">${safe(p.authors)}</p><p class="pub-citation"><em>${safe(p.journal)}</em>${p.citation?', '+safe(p.citation):''}.</p><div class="pub-meta"><span>${safe(areaLabels[p.area])}</span>${p.kind==='proceedings'?'<span>Conference proceeding</span>':''}${p.kind==='accepted'?'<span class="accepted-status">Accepted · awaiting publication</span>':`<a href="${safe(url)}" target="_blank" rel="noopener noreferrer">${linkLabel} ↗</a>`}</div></div></article>`;}).join('')}</section>`).join('') || '<p class="no-results">No matching publications. Try another term or filter.</p>';
+ const label=(kind==='journal'?'journal articles':kind==='proceedings'?'conference proceedings':kind==='accepted'?'accepted articles':'publication records');
  document.getElementById('pubCount').textContent=`Showing ${records.length} of ${publications.filter(p=>kind==='all'||p.kind===kind).length} ${label} from the CV.`;
 }
 for (const id of ['pubSearch','pubFilter','pubKind']) {const el=document.getElementById(id);if(el)el.addEventListener(id==='pubSearch'?'input':'change',renderPublications);}
