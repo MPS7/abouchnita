@@ -1,3 +1,7 @@
+# M³CAP² Lab website
+
+Multiscale Modeling and Mechanistically Constrained AI for Physiological Problems Lab, Department of Mathematical Sciences, The University of Texas at El Paso.
+
 # Anass Bouchnita — PI academic website (December 2026)
 
 This is a static, multipage academic website. It retains the original navy/ivory academic style and includes the site owner's existing portrait and scholarly figures.

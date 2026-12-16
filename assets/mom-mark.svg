@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">MoM Lab mark</title>
+  <desc id="desc">Greek letter mu, arrow, and capital M to symbolize micro-to-macro multiscale mechanisms</desc>
+  <rect x="6" y="6" width="148" height="148" rx="28" fill="#071d38"/>
+  <rect x="6" y="6" width="148" height="148" rx="28" fill="none" stroke="#ff8200" stroke-width="4"/>
+  <text x="27" y="98" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-style="italic" fill="#f7f6f2">μ</text>
+  <path d="M62 81 H104" stroke="#ff8200" stroke-width="6" stroke-linecap="round"/>
+  <path d="M96 70 L110 81 L96 92" fill="none" stroke="#ff8200" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="112" y="99" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" fill="#f7f6f2">M</text>
+</svg>
