@@ -1,6 +1,6 @@
-# M³CAP² Lab website
+# M³-L Lab website
 
-Multiscale Modeling and Mechanistically Constrained AI for Physiological Problems Lab, Department of Mathematical Sciences, The University of Texas at El Paso.
+Multiscale Modelling and Mechanistic Learning Lab, Department of Mathematical Sciences, The University of Texas at El Paso.
 
 # Anass Bouchnita — PI academic website (December 2026)
 

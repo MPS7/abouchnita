@@ -6,3 +6,6 @@
 - Preserved the existing research pages, publications, software, and PI academic profile.
 - UTEP logo is the official University website image, referenced directly: https://www.utep.edu/_colleges-cascade-files/images/UTEP-Footer.png . Internet access is required for the logo; local download was unavailable during editing. Verify branding against https://www.utep.edu/marketing-and-communications/visual-brand/ before public deployment.
 - Static GitHub Pages site; no build step needed.
+
+## Final branding update
+- The current name is M³-L Lab (Multiscale Modelling and Mechanistic Learning). The UTEP logo is retained as the sole header mark.
